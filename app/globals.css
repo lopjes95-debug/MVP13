@@ -1,0 +1,118 @@
+/* ───────── Cinematic Background ───────── */
+
+.cinematic-bg {
+  background: url('/rapyard-bg.png') center/cover no-repeat;
+  position: relative;
+}
+
+/* ───────── Chrome Title Text ───────── */
+
+.chrome-text {
+  background: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #d4d4d4 20%,
+    #8c8c8c 40%,
+    #3a3a3a 60%,
+    #8c8c8c 80%,
+    #ffffff 100%
+  );
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 20px rgba(255, 120, 0, 0.4);
+}
+
+/* ───────── Molten Subtitle ───────── */
+
+.molten {
+  color: #ff6a00;
+  text-shadow:
+    0 0 10px rgba(255, 120, 0, 0.7),
+    0 0 20px rgba(255, 120, 0, 0.5),
+    0 0 40px rgba(255, 120, 0, 0.3);
+}
+
+/* ───────── Industrial Panel ───────── */
+
+.panel {
+  background: rgba(20, 20, 20, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  box-shadow:
+    inset 0 0 20px rgba(0, 0, 0, 0.6),
+    0 0 30px rgba(255, 120, 0, 0.2);
+}
+
+/* ───────── Cinematic Button ───────── */
+
+.cinematic-btn {
+  background: linear-gradient(to right, #ff6a00, #ff3b00);
+  border: none;
+  color: black;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+  box-shadow:
+    0 0 10px rgba(255, 120, 0, 0.6),
+    0 0 20px rgba(255, 120, 0, 0.4);
+}
+
+.cinematic-btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 20px rgba(255, 120, 0, 0.8),
+    0 0 40px rgba(255, 120, 0, 0.6);
+}
+
+/* ───────── Gate Split Layers (for GSAP) ───────── */
+
+.gate-left,
+.gate-right {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(4px);
+  box-shadow: inset 0 0 40px rgba(255, 120, 0, 0.15);
+  z-index: 5;
+}
+
+.light-burst,
+.fog-layer,
+.embers {
+  z-index: 4;
+}
+
+/* Optional fog + embers textures if you add images */
+
+.fog-layer {
+  background: url('/fog.png') center/cover repeat-x;
+  opacity: 0.25;
+}
+
+.embers {
+  background: url('/embers.png') center/cover repeat;
+  opacity: 0.15;
+}
+
+/* ───────── Sparks Layer ───────── */
+
+.sparks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255,180,80,0.4), transparent 70%);
+  opacity: 0;
+  mix-blend-mode: screen;
+}
+
+.spark {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: rgba(255,180,80,0.9);
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(255,180,80,0.8);
+  opacity: 0;
+}
