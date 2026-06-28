@@ -2,11 +2,7 @@
 const nextConfig = {
   reactStrictMode: true,
 
-  experimental: {
-    serverActions: true
-  },
-
-  images: {
+    images: {
     remotePatterns: [
       {
         protocol: "https",
